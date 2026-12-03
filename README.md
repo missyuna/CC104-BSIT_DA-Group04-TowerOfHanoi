@@ -3,10 +3,10 @@
 **Overview:**  Tower of Hanoi is an interactive, browser-based puzzle game created in HTML, CSS, and JavaScript to demonstrate the practical use of Stacks (LIFO), move validation, and win-state checking. The player must transfer three disks from Tower A to Tower C using Tower B as an auxiliary tower while following the game's stack rules and trying to finish in as few moves as possible (the minimum/optimal move count for 3 disks is 7 moves). The application runs locally in a browser by opening index.html with no database, backend, game engine, or internet connection required. 
 
 ## **Group Members**
-1.	Velasco, Edritz Sampol – Interface Structure
-2.	Soriano, Aleona Fe De Guzman – Data Structure and Algorithms
-3.	Tamayo, Imee Belle Villanueva – Visual Design
-4.	Pijera, Lindsay Marie Macaranas – Gameplay and testing
+1.	Velasco, Edritz Sampol – **Interface Structure**
+2.	Soriano, Aleona Fe De Guzman – **Data Structure and Algorithms**
+3.	Tamayo, Imee Belle Villanueva – **Visual Design**
+4.	Pijera, Lindsay Marie Macaranas – **Gameplay and testing**
 
 ## **Gameplay Instructions**
 1.	Open index.html in a web browser. 
