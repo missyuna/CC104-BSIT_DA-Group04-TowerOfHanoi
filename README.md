@@ -1,11 +1,14 @@
 Tower of Hanoi
 CC104 – Data Structures and Algorithms | Course Term Project
+
 Overview:  Tower of Hanoi is an interactive, browser-based puzzle game created in HTML, CSS, and JavaScript to demonstrate the practical use of Stacks (LIFO), move validation, and win-state checking. The player must transfer three disks from Tower A to Tower C using Tower B as an auxiliary tower while following the game's stack rules and trying to finish in as few moves as possible (the minimum/optimal move count for 3 disks is 7 moves). The application runs locally in a browser by opening index.html with no database, backend, game engine, or internet connection required. 
+
 Group Members
 1.	Velasco, Edritz Sampol – Interface Structure
 2.	Soriano, Aleona Fe De Guzman – Data Structure and Algorithms
 3.	Tamayo, Imee Belle Villanueva – Visual Design
 4.	Pijera, Lindsay Marie Macaranas – Gameplay and testing
+
 Gameplay Instructions
 1.	Open index.html in a web browser. 
 2.	Click a tower to select it as the source tower (its top disk lifts and the tower is highlighted). 
@@ -16,6 +19,7 @@ o	A larger disk can never be placed on top of a smaller disk.
 o	Selecting an empty tower as the source is rejected. 
 5.	Win the game by moving all three disks onto Tower C. 
 6.	Click Reset Game at any time to reset all towers to their starting state and set the move counter back to 0. 
+
 Data Structures Used
 •	Three Stacks (LIFO – Last-In, First-Out): Each tower (A, B, and C) is represented as an array inside this.towers within the HanoiGame class (hanoi.js). 
 •	Stack Ordering: The end of each array (stack[stack.length - 1]) acts as the top of the stack. 
@@ -23,6 +27,7 @@ Data Structures Used
 o	A: [3, 2, 1] (3 is the largest disk at the bottom; 1 is the smallest disk at the top) 
 o	B: [] (empty) 
 o	C: [] (empty) 
+
 Algorithms & Key Functions
 Core Game Logic (hanoi.js — HanoiGame Class)
 •	push(tower, disk): Adds a disk to the top of this.towers[tower] using Array.prototype.push(). 
@@ -35,10 +40,12 @@ Core Game Logic (hanoi.js — HanoiGame Class)
 4.	If valid, pops the disk from from, pushes it onto to, increments this.moves by 1, and returns true; otherwise returns false without changing state or move count. 
 •	isComplete(): Checks the completion condition by returning true when this.towers.C.length === 3. 
 •	reset(): Resets this.towers to { A: [3, 2, 1], B: [], C: [] } and sets this.moves = 0. 
+
 User Interface & Event Handling (game.js)
 •	Tower Selection & Turn Flow (handleTowerClick(towerKey)): Tracks selectedTower, highlights the selected tower, blocks moves after completion or from empty towers, calls game.move(source, towerKey), displays error/status messages, updates the move counter, and triggers the victory banner when complete. 
 •	Board & State Rendering (renderStacks(), updateCounter(), updateSelectedHighlight(), showVictory(), hideVictory()): Synchronizes the DOM disk stacks, move count, tower selection highlight, and victory display with HanoiGame. 
 •	Game Reset (resetGame()): Calls game.reset(), clears selectedTower, hides the victory banner, re-renders the board, and resets the status prompt. 
+
 Launch Instruction
 1.	Obtain the project files (or clone/download the GitHub repository). 
 2.	Open index.html directly in a web browser (no server, database, or internet connection is required). 
