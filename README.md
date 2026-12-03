@@ -21,29 +21,43 @@ o	Selecting an empty tower as the source is rejected.
 6.	Click Reset Game at any time to reset all towers to their starting state and set the move counter back to 0. 
 
 Data Structures Used
-•	Three Stacks (LIFO – Last-In, First-Out): Each tower (A, B, and C) is represented as an array inside this.towers within the HanoiGame class (hanoi.js). 
-•	Stack Ordering: The end of each array (stack[stack.length - 1]) acts as the top of the stack. 
+
+•	Three Stacks (LIFO – Last-In, First-Out): Each tower (A, B, and C) is represented as an array inside this.towers within the HanoiGame class (hanoi.js).
+
+•	Stack Ordering: The end of each array (stack[stack.length - 1]) acts as the top of the stack.
+
 •	Initial State:
+
 o	A: [3, 2, 1] (3 is the largest disk at the bottom; 1 is the smallest disk at the top) 
 o	B: [] (empty) 
 o	C: [] (empty) 
 
 Algorithms & Key Functions
 Core Game Logic (hanoi.js — HanoiGame Class)
+
 •	push(tower, disk): Adds a disk to the top of this.towers[tower] using Array.prototype.push(). 
+
 •	pop(tower): Removes and returns the top disk from this.towers[tower] using Array.prototype.pop(). 
+
 •	peek(tower): Inspects and returns the top disk (stack[stack.length - 1]) without removing it, returning undefined if the tower is empty. 
+
 •	move(from, to): Validates and executes a single-disk transfer:
+
 1.	Checks that both from and to are valid towers and from !== to. 
 2.	Uses peek(from) to verify the source tower is not empty (sourceDisk !== undefined). 
 3.	Uses peek(to) to verify the destination is either empty or holds a disk larger than or equal to sourceDisk (targetDisk === undefined || sourceDisk <= targetDisk). 
-4.	If valid, pops the disk from from, pushes it onto to, increments this.moves by 1, and returns true; otherwise returns false without changing state or move count. 
+4.	If valid, pops the disk from from, pushes it onto to, increments this.moves by 1, and returns true; otherwise returns false without changing state or move count.
+    
 •	isComplete(): Checks the completion condition by returning true when this.towers.C.length === 3. 
+
 •	reset(): Resets this.towers to { A: [3, 2, 1], B: [], C: [] } and sets this.moves = 0. 
 
 User Interface & Event Handling (game.js)
+
 •	Tower Selection & Turn Flow (handleTowerClick(towerKey)): Tracks selectedTower, highlights the selected tower, blocks moves after completion or from empty towers, calls game.move(source, towerKey), displays error/status messages, updates the move counter, and triggers the victory banner when complete. 
+
 •	Board & State Rendering (renderStacks(), updateCounter(), updateSelectedHighlight(), showVictory(), hideVictory()): Synchronizes the DOM disk stacks, move count, tower selection highlight, and victory display with HanoiGame. 
+
 •	Game Reset (resetGame()): Calls game.reset(), clears selectedTower, hides the victory banner, re-renders the board, and resets the status prompt. 
 
 Launch Instruction
