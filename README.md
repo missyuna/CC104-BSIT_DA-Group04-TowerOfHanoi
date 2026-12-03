@@ -28,9 +28,12 @@ Data Structures Used
 
 •	Initial State:
 
-o	A: [3, 2, 1] (3 is the largest disk at the bottom; 1 is the smallest disk at the top) 
+o	A: [3, 2, 1] (3 is the largest disk at the bottom; 1 is the smallest disk at the top)
+
 o	B: [] (empty) 
+
 o	C: [] (empty) 
+
 
 Algorithms & Key Functions
 Core Game Logic (hanoi.js — HanoiGame Class)
