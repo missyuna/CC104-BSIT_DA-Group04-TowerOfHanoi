@@ -1,5 +1,4 @@
-### **Tower of Hanoi**
-**CC104 – Data Structures and Algorithms | Course Term Project**
+## **Tower of Hanoi | CC104 – Data Structures and Algorithms | Course Term Project**
 
 **Overview:**  Tower of Hanoi is an interactive, browser-based puzzle game created in HTML, CSS, and JavaScript to demonstrate the practical use of Stacks (LIFO), move validation, and win-state checking. The player must transfer three disks from Tower A to Tower C using Tower B as an auxiliary tower while following the game's stack rules and trying to finish in as few moves as possible (the minimum/optimal move count for 3 disks is 7 moves). The application runs locally in a browser by opening index.html with no database, backend, game engine, or internet connection required. 
 
@@ -70,7 +69,7 @@ o	**C:** [] (empty)
 
 ## **Screenshots**
 
-**Initial Game Screen**
+#**Initial Game Screen**
 
 
 <img width="1366" height="768" alt="Screenshot 2026-12-01 232249" src="https://github.com/user-attachments/assets/16d19592-0005-4b72-9d39-42cd70184c30" />
@@ -78,7 +77,7 @@ o	**C:** [] (empty)
 
 
 
-**Selected Tower & Valid Move**
+#**Selected Tower & Valid Move**
 
 
 <img width="1366" height="768" alt="Screenshot 2026-12-01 232355" src="https://github.com/user-attachments/assets/851a3f53-a2e9-431f-84af-810457fef817" />
@@ -86,7 +85,7 @@ o	**C:** [] (empty)
 
 
 
-**Invalid Move / Error Guard**
+#**Invalid Move / Error Guard**
 
 
 <img width="1366" height="768" alt="Screenshot 2026-12-01 232442" src="https://github.com/user-attachments/assets/774c6651-2b1a-4ee0-91b8-dfc976485a0a" />
@@ -97,7 +96,7 @@ o	**C:** [] (empty)
 
 
 
-**Victory / Completion State**
+#**Victory / Completion State**
 
 
 <img width="1366" height="768" alt="Screenshot 2026-12-01 232618" src="https://github.com/user-attachments/assets/d05db622-d1c8-4c86-895a-7d74bcfd2194" />
